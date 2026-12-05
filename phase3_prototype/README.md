@@ -1,6 +1,6 @@
 # Utah DMV Redesign — Phase 3 Prototype
 
-**[Open the interactive Figma prototype](https://www.figma.com/design/VxCsU5qEg6CnJO4SGrO14t/Utah-DMV-%E2%80%94-Service-Prototype?node-id=2-2&t=OU4j3bPUnw1KYCCJ-1)**
+**[Open the interactive Figma prototype](https://www.figma.com/proto/VxCsU5qEg6CnJO4SGrO14t/Utah-DMV-%E2%80%94-Service-Prototype?node-id=2-3&p=f&t=Zj5oS2sDZwmxHAQk-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A2&starting-point-node-id=2%3A3&show-proto-sidebar=1)**
 
 This prototype supports two usability tasks: finding a weekday afternoon appointment for out-of-state vehicle registration and checking walk-inavailability for damaged license plate replacement. Both tasks start on the Utah DMV homepage.
 
